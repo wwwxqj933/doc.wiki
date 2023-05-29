@@ -1,4 +1,4 @@
-# SSH Keyの設定（SourceTree for Windows）
+# SSH Keyの設定（SourceTree for Mac）
 
 ※下記はGitとSource Treeをインストールしていることが前提です。<br>
 　まだの場合はインストールして下さい。
