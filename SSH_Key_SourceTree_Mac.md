@@ -65,7 +65,7 @@
 適当なリポジトリをクローンしようとするとパスワードが求められるので、<br>
 Githubで生成したトークンを入力します。
 
-![07](https://github.com/wwwxqj933/doc/assets/23113375/22d76b89-15d9-4c86-8940-ce05ffed4ebd)
+![07](https://github.com/wwwxqj933/doc/assets/23113375/5204cd74-2953-4684-a3f9-8f2f566ac542)
 
 ![08](https://github.com/wwwxqj933/doc/assets/23113375/c2b87862-611c-4081-b9cd-f5e747241bd3)
 
