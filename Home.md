@@ -8,10 +8,10 @@
 - [SSH Keyの設定](https://github.com/wwwxqj933/doc/wiki/SSH_Key_SourceTree) （[Macの設定はこちら](https://github.com/wwwxqj933/doc/wiki/SSH_Key_SourceTree_Mac)）
 
 ## Git運用方法
-- [GitHub Flow による開発](https://github.com/wwwxqj933/jpc_library/wiki/GitHubFlow#github-flow)
-- [Issue を作る際の注意点](https://github.com/wwwxqj933/jpc_library/wiki/GitHubFlow#issues)
-- [Pull Request を作る際の注意点](https://github.com/wwwxqj933/jpc_library/wiki/GitHubFlow#prs)
-- [除外ファイルの設定](https://github.com/wwwxqj933/jpc_library/wiki/GitHubFlow#ignore)
+- [GitHub Flow による開発](https://github.com/wwwxqj933/doc/wiki/GitHubFlow#github-flow)
+- [Issue を作る際の注意点](https://github.com/wwwxqj933/doc/wiki/GitHubFlow#issues)
+- [Pull Request を作る際の注意点](https://github.com/wwwxqj933/doc/wiki/GitHubFlow#prs)
+- [除外ファイルの設定](https://github.com/wwwxqj933/doc/wiki/GitHubFlow#ignore)
 
 ## GitHub設定
 - [Issueのラベル](https://github.com/wwwxqj933/doc/wiki/GitHubLabel)
