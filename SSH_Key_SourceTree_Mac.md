@@ -9,9 +9,9 @@
 
 ## 1. SSHキーの作成と保存
 
-↓Source Treeの「ツール」メニューから「SSHキーの作成／インポート」を選択
+↓歯車アイコン内の「アカウント」メニューをクリック
 
-![ssh11](https://user-images.githubusercontent.com/40651991/45033087-72a41280-b08e-11e8-9166-9c9eb377ab20.png)
+![01](https://github.com/wwwxqj933/doc/assets/23113375/15022c62-c93b-4b60-a73c-ad0d382d8b1c)
 
 ↓公開鍵と秘密鍵のペアを作る「PuTTY Key Generator」が起動するので「Generate」をクリック<br>
 ※RSA署名が廃止になった場合は「ECDSA」にチェック
