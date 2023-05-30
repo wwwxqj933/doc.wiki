@@ -49,8 +49,16 @@
 
 ![01_02](https://github.com/wwwxqj933/doc/assets/23113375/79a263fd-9ba6-4855-a442-3982fad9e013)
 
-## 3. SSHをキーチェーンに登録
-ターミナルで下記を実行
+
+## 3. キーチェーンに登録
+
+↓ターミナルで下記を実行
+
+![08](https://github.com/wwwxqj933/doc/assets/23113375/c2b87862-611c-4081-b9cd-f5e747241bd3)
+
+## 4. パスワード入力
+適当なリポジトリをクローンしようとするとパスワードが求められるので、<br>
+Githubで生成したトークンを入力します。
 
 ![07](https://github.com/wwwxqj933/doc/assets/23113375/22d76b89-15d9-4c86-8940-ce05ffed4ebd)
 
