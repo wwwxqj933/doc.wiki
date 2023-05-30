@@ -21,11 +21,10 @@
 
 ![03](https://github.com/wwwxqj933/doc/assets/23113375/5069881f-2c81-45d7-8856-e0f2a1751df5)
 
-↓鍵は、公開鍵と秘密鍵の2つ1組となります。<br>
-[Key passphrase][Confirm passphrase]を任意で入力（パスワードみたいなものです）<br>
-公開鍵は「Save public key」で任意の場所に保存します。<br>続いて「Save private key」で秘密鍵を保存します。公開鍵と秘密鍵は同じ場所で良いです。
+↓SSHキーの作成画面が表示され、パスフレーズを聞かれますが、<br>
+空欄のまま作成ボタンをクリック。
 
-![20](https://user-images.githubusercontent.com/40651991/45622955-b4867d00-bac0-11e8-8a36-905421aafea3.png)
+![04](https://github.com/wwwxqj933/doc/assets/23113375/50c3f832-13d4-4465-b221-2614f5867299)
 
 ↓以上で鍵の生成と保存は完了です。<br>公開鍵の名前は一般的な「id_rsa.pub」、秘密鍵は「id_rsa.ppk」としました。
 
