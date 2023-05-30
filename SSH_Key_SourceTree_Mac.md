@@ -15,21 +15,21 @@
 
 ↓追加ボタンをクリックしてアカウント追加をします。
 
-![02](https://github.com/wwwxqj933/doc/assets/23113375/d5a5476c-c114-4951-ad3b-0a094862f2e8)
+![02](https://github.com/wwwxqj933/doc/assets/23113375/5a60088f-8aa7-4f04-9d58-ac9a5af7417a)
 
 ↓必要事項を入力or選択し、「キーを生成」クリックします。
 
-![03](https://github.com/wwwxqj933/doc/assets/23113375/5069881f-2c81-45d7-8856-e0f2a1751df5)
+![03](https://github.com/wwwxqj933/doc/assets/23113375/f2223968-b920-4028-a9cf-347bf49a6834)
 
 ↓SSHキーの作成画面が表示され、パスフレーズを聞かれますが、<br>
 空欄のまま作成ボタンをクリックします。
 
-![04](https://github.com/wwwxqj933/doc/assets/23113375/50c3f832-13d4-4465-b221-2614f5867299)
+![04](https://github.com/wwwxqj933/doc/assets/23113375/e56e95e6-0567-4486-82e8-ba7ac29bd560)
 
 ↓作成したSSHキーのファイル名（公開鍵）が表示されるので、<br>
 「クリップボードにコピー」をクリックし、保存ボタンをクリックします。
 
-![05](https://github.com/wwwxqj933/doc/assets/23113375/4f4c8214-fda9-4603-a822-f3a01544d309)
+![05](https://github.com/wwwxqj933/doc/assets/23113375/a142cf9d-cded-45ce-a909-bf7045cff7cc)
 
 
 ## 2. GitHub側で公開鍵を設定
