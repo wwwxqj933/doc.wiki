@@ -56,10 +56,15 @@
 
 ![09](https://github.com/wwwxqj933/doc/assets/23113375/f0dc6731-def1-4faf-9fb9-dad9338085c9)
 
+↓「ssh -T git@github.com」を入力
+
 ![10](https://github.com/wwwxqj933/doc/assets/23113375/4a7f4e3f-5c56-464e-b6cb-8a099caa4535)
+
+↓「Are yout sure you want continue connecting (yes/no/[fingerprint])?」と聞かれるので、「yes」を入力。
 
 ![11](https://github.com/wwwxqj933/doc/assets/23113375/4f3b3821-1761-49d4-80b7-151e94a84e76)
 
+「Hi ユーザー名! You've succesfully authenticated,...」と表示されればOKです。
 
 ## 4. パスワード入力
 ↓適当なリポジトリをクローンしようとするとパスワードが求められるので、<br>
