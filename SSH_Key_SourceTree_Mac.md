@@ -35,7 +35,7 @@
 ## 2. GitHub側で公開鍵を設定
 ↓GitHubの管理画面メニュー「SSH and GPG keys」で公開鍵を設定
 
-![01_01](https://github.com/wwwxqj933/doc/assets/23113375/30a649ca-3130-4ebd-8963-074458bf66b3)
+![01_01](https://github.com/wwwxqj933/doc/assets/23113375/07b997f0-9376-4c07-a3d2-cc2ea824771d)
 
 ↓「New SSH key」をクリック
 
