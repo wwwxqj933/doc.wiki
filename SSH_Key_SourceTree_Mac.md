@@ -19,7 +19,7 @@
 
 ↓必要事項を入力or選択し、「キーを生成」クリック。
 
-![03](https://github.com/wwwxqj933/doc/assets/23113375/c9b052d6-318f-4675-982a-5ec6e05d134e)
+![03](https://github.com/wwwxqj933/doc/assets/23113375/5069881f-2c81-45d7-8856-e0f2a1751df5)
 
 ↓鍵は、公開鍵と秘密鍵の2つ1組となります。<br>
 [Key passphrase][Confirm passphrase]を任意で入力（パスワードみたいなものです）<br>
