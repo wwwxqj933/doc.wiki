@@ -49,8 +49,9 @@
 
 ![01_02](https://github.com/wwwxqj933/doc/assets/23113375/79a263fd-9ba6-4855-a442-3982fad9e013)
 
-## ※Source Treeで毎回SSH Keyについて聞かれる場合
-「ツール」→「オプション」→「全般」タブで鍵までのパスを指定する
+## 3. SSHをキーチェーンに登録
+ターミナルで下記を実行
 
-![sshkey](https://user-images.githubusercontent.com/40651991/45622464-09c18f00-babf-11e8-96de-c3977c7efd0a.png)
+![07](https://github.com/wwwxqj933/doc/assets/23113375/22d76b89-15d9-4c86-8940-ce05ffed4ebd)
+
 
