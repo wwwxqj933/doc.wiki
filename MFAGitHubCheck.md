@@ -12,7 +12,7 @@
 
 ↓右上のアイコンから Settings をクリック。
 
-![auth01](https://user-images.githubusercontent.com/40651991/44951637-1bdae500-aea4-11e8-89fb-d8ab07c6dbe2.png)
+![44951637-1bdae500-aea4-11e8-89fb-d8ab07c6dbe2](https://github.com/wwwxqj933/doc/assets/23113375/fda9b2eb-9afe-4b41-9372-5abeb03fb683)
 
 ↓Security をクリック。Setup two-factor authentication をクリック。
 
