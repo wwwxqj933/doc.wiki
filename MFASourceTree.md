@@ -2,7 +2,7 @@
 
 ↓「Developer Settings」をクリック
 
-![mfa15](https://user-images.githubusercontent.com/40651991/45037003-e3e8c300-b098-11e8-9dbb-6600963fdd56.png)
+![45037003-e3e8c300-b098-11e8-9dbb-6600963fdd56](https://github.com/wwwxqj933/doc/assets/23113375/8580da62-d8f9-4b64-954a-a0483c36877f)
 
 ↓「Personal access tokens」をクリック
 
