@@ -6,6 +6,7 @@
 ## SourceTree設定
 - [SourceTreeでGitHubの2段階認証を通す方法](https://github.com/wwwxqj933/doc/wiki/MFASourceTree)
 - [SSH Keyの設定（SourceTree for Windows）](https://github.com/wwwxqj933/doc/wiki/SSH_Key_SourceTree)
+- [SSH Keyの設定（SourceTree for Mac）](https://github.com/wwwxqj933/doc/wiki/SSH_Key_SourceTree_Mac)
 
 ## Git運用方法
 - [GitHub Flow による開発](https://github.com/wwwxqj933/jpc_library/wiki/GitHubFlow#github-flow)
