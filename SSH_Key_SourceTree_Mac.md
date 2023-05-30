@@ -43,7 +43,7 @@
 
 ↓Titleは任意で入力し、Keyには生成した公開鍵をペーストする。OKなら「Add SSH key」をクリック。
 
-![_r2_c2](https://user-images.githubusercontent.com/40651991/45035541-30ca9a80-b095-11e8-8947-02abbf727c77.png)
+![01_02](https://github.com/wwwxqj933/doc/assets/23113375/79a263fd-9ba6-4855-a442-3982fad9e013)
 
 ## ※Source Treeで毎回SSH Keyについて聞かれる場合
 「ツール」→「オプション」→「全般」タブで鍵までのパスを指定する
