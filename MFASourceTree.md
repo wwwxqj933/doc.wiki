@@ -23,10 +23,10 @@
 
 ↓Source Treeで接続
 
-![sourcetree-win](https://user-images.githubusercontent.com/40651991/44956634-085e6700-af02-11e8-9295-fe0ed19044ff.png)
+![44956634-085e6700-af02-11e8-9295-fe0ed19044ff](https://github.com/wwwxqj933/doc/assets/23113375/b0ff4329-89f9-4a4d-8eeb-06a22fc06bef)
 
 ↓先程、生成したトークンをパスワードにペースト
 
-![mfa20](https://user-images.githubusercontent.com/40651991/45038222-c406ce80-b09b-11e8-9050-809fc63943d1.png)
+![45038222-c406ce80-b09b-11e8-9050-809fc63943d1](https://github.com/wwwxqj933/doc/assets/23113375/eea5a845-606c-4c09-8b9b-70954bd527f1)
 
 
