@@ -31,6 +31,10 @@
 
 ![05](https://github.com/wwwxqj933/doc/assets/23113375/a142cf9d-cded-45ce-a909-bf7045cff7cc)
 
+↓するとアカウントが追加されたことが確認できます。
+
+![06](https://github.com/wwwxqj933/doc/assets/23113375/f2b5d973-e562-466a-ad4b-a30510e50ef5)
+
 
 ## 2. GitHub側で公開鍵を設定
 ↓GitHubの管理画面メニュー「SSH and GPG keys」で公開鍵を設定
