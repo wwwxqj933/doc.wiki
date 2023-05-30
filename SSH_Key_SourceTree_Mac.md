@@ -13,14 +13,13 @@
 
 ![01](https://github.com/wwwxqj933/doc/assets/23113375/15022c62-c93b-4b60-a73c-ad0d382d8b1c)
 
-↓公開鍵と秘密鍵のペアを作る「PuTTY Key Generator」が起動するので「Generate」をクリック<br>
-※RSA署名が廃止になった場合は「ECDSA」にチェック
+↓追加ボタンをクリックしてアカウント追加をします。
 
-![ssh12](https://user-images.githubusercontent.com/40651991/45033091-73d53f80-b08e-11e8-93e3-209a6a777156.png)
+![02](https://github.com/wwwxqj933/doc/assets/23113375/d5a5476c-c114-4951-ad3b-0a094862f2e8)
 
-↓Keyの枠内でカーソルを動かすと、マウスの動きに応じて、<br>ランダムなデータを利用し、鍵を生成します
+↓必要事項を入力or選択し、「キーを生成」クリック。
 
-![ssh13](https://user-images.githubusercontent.com/40651991/45033095-76d03000-b08e-11e8-9b7e-f2dc51c452f1.png)
+![03](https://github.com/wwwxqj933/doc/assets/23113375/c9b052d6-318f-4675-982a-5ec6e05d134e)
 
 ↓鍵は、公開鍵と秘密鍵の2つ1組となります。<br>
 [Key passphrase][Confirm passphrase]を任意で入力（パスワードみたいなものです）<br>
