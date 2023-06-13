@@ -25,7 +25,7 @@ $ npm install @azu/github-label-setup -g
 
 ## 3.ラベル管理用のJSONファイル作成
 標準提供の<a href="https://github.com/azu/github-label-setup/blob/master/labels.json" target="_blank">ラベル一覧</a>を参考に `labels.json` を作成し、リポジトリの直下に配置して下さい。  
-※JSONのフォーマットファイルは<a href="https://github.com/Jpc-ltd/doc/files/9482636/labels.zip" target="_blank">こちら</a>よりダウンロードしてください。
+※JSONのフォーマットファイルは<a href="https://gist.github.com/wwwxqj933/53c526f7f69bd07bf595d9c3f0cb3a0f/archive/2c29dfffbef48429a5265618ebcbcb2bc2e88643.zip" target="_blank">こちら</a>よりダウンロードしてください。
 
 
 ## 4.ファイルのセットアップ
