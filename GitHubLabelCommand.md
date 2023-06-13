@@ -50,7 +50,7 @@ $ github-label-setup -d -A --token <access-token> --labels /path/to/labels.json
 変更内容が期待通りであれば `-d` オプションを外し、実際に変更を加えます。
 
 ```
-$ github-label-setup -A --token <access-token> --labels /path/to/labels.json
+$ github-label-setup -A --token <access-token> --labels /ラベルの格納パス/labels.json
 ```
 
 ラベルの変更ができたら完了です。  
