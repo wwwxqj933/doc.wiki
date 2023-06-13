@@ -56,4 +56,4 @@ $ github-label-setup -A --token <access-token> --labels /ラベルの格納パ�
 ラベルの変更ができたら完了です。  
 `labels.json` は削除して大丈夫です。
 
-![label](https://user-images.githubusercontent.com/40651991/188291767-715a495c-6507-4269-baa5-e614204da6c5.png)
+![スクリーンショット 2023-06-13 18 23 23](https://github.com/wwwxqj933/doc/assets/23113375/270baa53-7d5f-4b06-afa3-5fbb6886781d)
