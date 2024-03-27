@@ -44,4 +44,4 @@ Issue が長くなってきたら、別の Issue に分割することを検討�
 分割した Issue のコメントには、必ず元の `# + Issue 番号` を書きます。
 
 ## Issueの参考キャプチャ
-![113553065-19c7fc80-9632-11eb-9929-2d70dad7324a](https://github.com/wwwxqj933/doc/assets/23113375/f50d3f02-62f3-4af6-ac98-c47836c75f2d)
+![113553065-19c7fc80-9632-11eb-9929-2d70dad7324a](https://github.com/wwwxqj933/doc/assets/23113375/ddec866e-7166-4f97-9dc1-4c937e2d1e0a)
